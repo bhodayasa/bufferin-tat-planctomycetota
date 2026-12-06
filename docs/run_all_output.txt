@@ -1,0 +1,173 @@
+
+===== analysis_lineage_permutation_bootstrap.py =====
+counts:
+  Planctomycetota Buf2                69/98     70.41%
+  Buf2, other phyla                   33/990     3.33%
+  Buf1, other phyla                   13/1000    1.30%
+  Acidobacteriota Buf2                17/83     20.48%
+  Verrucomicrobiota Buf2               4/49      8.16%
+  Planctomycetota secretome           13/171     7.60%
+  Acidobacteriota secretome           37/377     9.81%
+
+named genera: 17  -> Aureliella, Blastopirellula, Bremerella, Frigoriglobus, Fuerstiella, Gimesia, Kolteria, Lignipirellula, Pirellula, Planctomicrobium, Planctomyces, Planctopirus, Polystyrenella, Roseimaritima, Rosistilla, Symmachiella, Tautonia
+
+permutation: obs diff=0.6707  null max=0.1437  exceedances=0/50000
+
+forest:
+  Planctomycetota Buf2 vs Buf2 other phyla        21.12  katz 14.75-30.25  boot 15.27-31.75  p=7.14e-60
+  Planctomycetota Buf2 vs own secretome            9.26  katz 5.41-15.86  boot 5.88-18.45  p=1.92e-27
+  Cultured isolates vs own secretome              13.15  katz 7.80-22.18  boot 8.55-24.43  p=3.01e-20
+  Acidobacteriota Buf2 vs own secretome            2.09  katz 1.24-3.52  boot 1.17-3.47  p=0.0129
+  Verrucomicrobiota Buf2 vs Planct secretome       1.07  katz 0.37-3.15  boot 0.21-2.79  p=1
+  Buf2 other phyla vs Buf1 other phyla             2.56  katz 1.36-4.84  boot 1.41-5.48  p=0.00265
+
+MNIO: {
+ "a": 16,
+ "n": 19,
+ "vs_other": {
+  "fold": 25.263157894736842,
+  "lo": 17.141086080654116,
+  "hi": 37.233763590670286,
+  "p": 6.025094255437836e-20
+ },
+ "vs_planct": {
+  "fold": 1.1960335621662852,
+  "lo": 0.9472453806407759,
+  "hi": 1.5101644315863503,
+  "p": 0.27087611901934594
+ }
+}
+
+===== analysis_logo_profiles_architecture.py =====
+groups: {'P_SEC': 29, 'P_TAT': 69, 'O_SEC': 957, 'O_TAT': 33}
+named genera: 17
+logo n: tat 64  planct sec 29  other sec 957
+max bits tat: 4.11  at pos 0
+
+lineage (named genera first):
+  Gimesia                              4/4   isolates 3
+  Blastopirellula                      3/3   isolates 3
+  Bremerella                           3/3   isolates 2
+  Planctomyces                         2/2   isolates 2
+  Aureliella                           1/1   isolates 1
+  Frigoriglobus                        1/1   isolates 1
+  Fuerstiella                          1/1   isolates 1
+  Kolteria                             1/1   isolates 1
+  Lignipirellula                       1/1   isolates 1
+  Pirellula                            1/1   isolates 1
+  Planctomicrobium                     1/1   isolates 1
+  Planctopirus                         1/1   isolates 1
+  Polystyrenella                       1/1   isolates 1
+  Roseimaritima                        1/1   isolates 1
+  Rosistilla                           1/1   isolates 0
+  Symmachiella                         1/1   isolates 1
+  Tautonia                             1/1   isolates 1
+  Rank-level label only (MAG)         44/73  isolates 0
+
+===== analysis_hregion.py =====
+n: {'P_TAT': 69, 'P_SEC': 29, 'O_TAT': 33, 'O_SEC': 957}
+
+=== h-region hydrophobicity (max mean Kyte-Doolittle, 9-aa window) ===
+  P_TAT  n=  69  mean= 1.961  median= 1.956  sd=0.256
+  P_SEC  n=  29  mean= 2.275  median= 2.289  sd=0.304
+  O_TAT  n=  33  mean= 2.068  median= 2.078  sd=0.267
+  O_SEC  n= 957  mean= 2.278  median= 2.278  sd=0.244
+
+=== Sec-avoidance test: is Tat h-region LESS hydrophobic? (one-sided) ===
+  Planctomycetota Tat vs Planct Sec      diff=-0.314  p=2.26e-06  rank-biserial=+0.589
+  Planctomycetota Tat vs other-phyla Sec diff=-0.318  p=4.7e-20  rank-biserial=+0.655
+  other-phyla Tat vs other-phyla Sec [pos ctrl] diff=-0.211  p=1.13e-05  rank-biserial=+0.433
+
+=== falsification check: Planct Sec should NOT differ from other-phyla Sec ===
+  Planct Sec vs other Sec  diff=-0.004  p=0.948 (two-sided)
+  Planct Tat vs other Tat  diff=-0.107  p=0.0618 (two-sided)
+
+=== secondary independent features ===
+  -- n-region net charge
+     P_TAT  mean=  1.86 median=   2.0
+     P_SEC  mean=  1.97 median=   2.0
+     O_TAT  mean=  2.33 median=   2.0
+     O_SEC  mean=  1.48 median=   1.0
+     P_TAT vs O_SEC p=0.00082
+  -- n-region length
+     P_TAT  mean= 16.38 median=  15.0
+     P_SEC  mean=  8.93 median=   8.0
+     O_TAT  mean= 12.52 median=  11.0
+     O_SEC  mean= 10.20 median=  10.0
+     P_TAT vs O_SEC p=2.47e-29
+  -- h-region start pos
+     P_TAT  mean= 16.38 median=  15.0
+     P_SEC  mean=  8.93 median=   8.0
+     O_TAT  mean= 12.52 median=  11.0
+     O_SEC  mean= 10.20 median=  10.0
+     P_TAT vs O_SEC p=2.47e-29
+
+=== window-size robustness (h-region hydrophobicity, P_TAT vs O_SEC) ===
+  win= 7  Tat= 2.052  Sec= 2.458  diff=-0.406  p=1.62e-23
+  win= 9  Tat= 1.961  Sec= 2.278  diff=-0.318  p=4.7e-20
+  win=11  Tat= 1.896  Sec= 2.239  diff=-0.344  p=2.3e-21
+  win=13  Tat= 1.706  Sec= 2.071  diff=-0.366  p=8.57e-27
+  -- n-region length, WITHIN phylum (Planct Tat vs Planct Sec)
+     Tat   n=69 median=15.0 mean=16.38
+     Sec   n=29 median=8.0 mean=8.93
+     two-sided p=2.15e-12   rank-biserial r=+0.887
+
+===== analysis_cregion.py =====
+n: {'P_TAT': 69, 'P_SEC': 29, 'O_TAT': 33, 'O_SEC': 957}
+
+=== c-region net charge (8 residues after the h-region) ===
+  P_TAT  n=  69  mean=-0.087  median= +0.0  pct charge>=+2:   0.0%
+  P_SEC  n=  29  mean=+0.069  median= +0.0  pct charge>=+2:   0.0%
+  O_TAT  n=  33  mean=+0.091  median= +0.0  pct charge>=+2:   3.0%
+  O_SEC  n= 957  mean=-0.096  median= +0.0  pct charge>=+2:   0.2%
+
+=== Sec-avoidance charge test: is the Tat c-region MORE positive? (one-sided) ===
+  Planctomycetota Tat vs Planct Sec            diff=-0.156  p=0.747  rank-biserial=-0.070
+  Planctomycetota Tat vs other-phyla Sec       diff=+0.009  p=0.0963  rank-biserial=+0.070
+  other-phyla Tat vs other-phyla Sec [pos ctrl] diff=+0.187  p=0.0177  rank-biserial=+0.160
+
+=== falsification control ===
+  Planct Sec vs other Sec  diff=+0.165  p=0.0553 (two-sided, expect ns)
+
+=== window-size robustness (P_TAT vs O_SEC) ===
+  c-win= 5  Tat=+0.029  Sec=-0.026  diff=+0.055  p=0.000235
+  c-win= 6  Tat=+0.014  Sec=-0.026  diff=+0.041  p=0.0137
+  c-win= 8  Tat=-0.087  Sec=-0.096  diff=+0.009  p=0.0963
+  c-win=10  Tat=-0.261  Sec=-0.223  diff=-0.038  p=0.309
+  c-win=12  Tat=-0.435  Sec=-0.306  diff=-0.129  p=0.692
+
+===== analysis_independence.py =====
+sequences: 98   Tat: 69   Sec: 29
+computing pairwise identities ...
+  4753 pairs   median identity 39.3%   max 100.0%
+  >= 50% identity:   1 clusters, largest 98; Tat share any 100.0%  majority 100.0%  all   0.0%  (sizes sum 98)
+  >= 60% identity:   5 clusters, largest 94; Tat share any  60.0%  majority  60.0%  all  40.0%  (sizes sum 98)
+  >= 70% identity:  54 clusters, largest 22; Tat share any  81.5%  majority  75.9%  all  68.5%  (sizes sum 98)
+  >= 80% identity:  90 clusters, largest  3; Tat share any  72.2%  majority  70.0%  all  70.0%  (sizes sum 98)
+  >= 90% identity:  96 clusters, largest  3; Tat share any  71.9%  majority  70.8%  all  70.8%  (sizes sum 98)
+
+taxonomy: 17 named genera covering 25 precursors (25 Tat); 73 precursors have no genus-level name (44 Tat)
+
+wrote independence.json
+
+===== make_figure1.py =====
+wrote figure1.png / figure1.pdf
+panel B n: [69, 29, 957]
+panel C: 22 0 47 29
+
+===== f1.py =====
+fig1 ok 0 / 50000
+
+===== f2.py =====
+fig2 ok  n-region medians: PlanctTat 15.0  PlanctSec 8.0  RR marker at 8.0
+
+===== f3.py =====
+fig3 ok
+
+===== f4.py =====
+fig5 ok ['1.6e-23', '4.7e-20', '2.3e-21', '8.6e-27']
+
+===== f567.py =====
+fig4 ok 17 genera
+fig6 ok
+fig7 ok  diffs [np.float64(0.055), np.float64(0.041), np.float64(0.009), np.float64(-0.038), np.float64(-0.129)] p [np.float64(0.0002), np.float64(0.0137), np.float64(0.0963), np.float64(0.3086), np.float64(0.6922)]
