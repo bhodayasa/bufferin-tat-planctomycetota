@@ -4,7 +4,6 @@ Data, code and analysis record supporting the preprint:
 
 > Bhoda Y. *Bufferin-2 precursors in Planctomycetota are predicted to carry twin-arginine signal
 > peptides, departing from the Sec-dependent export described for the family.*
-> bioRxiv [DOI to be assigned].
 
 Archived with a DOI at Zenodo: [doi:10.5281/zenodo.24912717](https://doi.org/10.5281/zenodo.24912717).
 
