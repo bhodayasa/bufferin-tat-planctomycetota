@@ -6,7 +6,7 @@ Data, code and analysis record supporting the preprint:
 > peptides, departing from the Sec-dependent export described for the family.*
 > bioRxiv [DOI to be assigned].
 
-Archived with a DOI at Zenodo: [DOI to be assigned].
+Archived with a DOI at Zenodo: [doi:10.5281/zenodo.24912717](https://doi.org/10.5281/zenodo.24912717).
 
 **Author:** Yash Bhoda, The Woodlands High School, The Woodlands, Texas, USA — ORCID [0009-0009-5461-1791](https://orcid.org/0009-0009-5461-1791)
 **Contact:** yash.r.bhoda@gmail.com
